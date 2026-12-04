@@ -1,0 +1,100 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FILES.PRJ</title>
+<meta name="description" content="Files.prj — a file manager and creative canvas for iOS.">
+<style>
+
+:root {
+    --bg: #ffffff;
+    --ink: #0a0a0a;
+    --ink-soft: #55585c;
+    --ink-faint: #8a8d91;
+    --line: rgba(10,10,10,0.14);
+}
+* { box-sizing: border-box; }
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+}
+.grid-bg {
+    position: fixed;
+    inset: 0;
+    background-color: #ffffff;
+    opacity: 0.4;
+    background-image: url('grid.png');
+    background-size: 230px 230px;
+    background-repeat: repeat;
+    z-index: 0;
+}
+
+
+.wrap {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px 40px;
+    text-align: center;
+}
+.wordmark {
+    width: min(380px, 72vw);
+    height: auto;
+    margin: 0 0 22px;
+}
+.tagline {
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0.005em;
+    color: var(--ink-soft);
+    margin: 0 0 40px;
+    max-width: 380px;
+    line-height: 1.55;
+}
+.links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.links a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+.links a:hover {
+    border-bottom-color: var(--ink-soft);
+}
+.links .dot {
+    opacity: 0.5;
+}
+
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="wrap">
+    <img class="wordmark" alt="Files.prj" src="wordmark.png">
+    <p class="tagline">Import, edit, and share your files in one place.</p>
+    <div class="links">
+        <a href="privacy.html">Privacy Policy</a>
+        <span class="dot">&middot;</span>
+        <a href="mailto:info@files-prj.com">Support</a>
+    </div>
+</div>
+</body>
+</html>
+
